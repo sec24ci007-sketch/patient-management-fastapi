@@ -36,7 +36,7 @@ PUT
 
 bash
 # Clone the repository
-git clone https://github.com/<your-username>/patient-management-fastapi.git
+git clone https://github.com/sec24ci007-sketch/patient-management-fastapi.git
 cd patient-management-fastapi
 
 # Install dependencies
